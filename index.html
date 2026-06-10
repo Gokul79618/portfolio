@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium portfolio website for Gokul Krishna - Full Stack Developer, Java Developer, Machine Learning Enthusiast">
+    <meta name="keywords" content="portfolio, full stack developer, java, spring boot, machine learning, computer science">
+    <meta name="author" content="Gokul Krishna">
+    <title>Gokul Krishna - Full Stack Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%2300d4ff'>G</text></svg>">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loader" class="loader">
+        <div class="loader-ring">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scrollProgress" class="scroll-progress"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="nav-brand">
+                <a href="#home" class="brand-logo">
+                    <span class="brand-letter">G</span>K
+                </a>
+            </div>
+            
+            <button id="hamburger" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul id="navMenu" class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#resume" class="nav-link">Resume</a></li>
+                <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="greeting">Hi, I'm</span>
+                    <span class="name">Gokul Krishna</span>
+                </h1>
+                
+                <p class="hero-subtitle">
+                    <span class="typing-text">Aspiring Full Stack Developer</span>
+                    <span class="cursor">|</span>
+                </p>
+
+                <p class="hero-description">
+                    Java Developer | Spring Boot Developer | Machine Learning Enthusiast
+                </p>
+
+                <p class="career-objective">
+                    Aspiring Full Stack Developer seeking an opportunity to build scalable, robust, and user-friendly web applications. Passionate about combining software engineering principles with intelligent system design to deliver efficient and impactful digital solutions.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="Gokul krishna resume.pdf" download class="btn btn-primary">
+                        <svg viewBox="0 0 24 24" width="18" height="18" style="display: inline; margin-right: 8px; vertical-align: middle;">
+                            <path fill="currentColor" d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                        </svg>
+                        Download Resume
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/Gokul79618" target="_blank" rel="noopener noreferrer" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24">
+                            <path fill="currentColor" d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                        GitHub
+                    </a>
+                    <a href="https://linkedin.com/in/gokul-krishna-66a723370" target="_blank" rel="noopener noreferrer" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24">
+                            <path fill="currentColor" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                        LinkedIn
+                    </a>
+                    <a href="mailto:kgokul7376@gmail.com" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24">
+                            <path fill="currentColor" d="M20 4h-16c-2.2 0-4 1.8-4 4v12c0 2.2 1.8 4 4 4h16c2.2 0 4-1.8 4-4v-12c0-2.2-1.8-4-4-4zm0 4l-8 5-8-5v0h16zm0 12h-16v-8l8 5 8-5v8z"/>
+                        </svg>
+                        Email
+                    </a>
+                </div>
+
+                <div class="scroll-indicator">
+                    <span>Scroll to explore</span>
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="profile-placeholder">
+                    <svg viewBox="0 0 200 200" class="profile-svg">
+                        <defs>
+                            <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#0099cc;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="100" cy="100" r="95" fill="none" stroke="url(#grad)" stroke-width="2"/>
+                        <circle cx="100" cy="60" r="30" fill="url(#grad)" opacity="0.8"/>
+                        <ellipse cx="100" cy="120" rx="45" ry="50" fill="url(#grad)" opacity="0.6"/>
+                        <circle cx="100" cy="100" r="90" fill="none" stroke="url(#grad)" stroke-width="1" opacity="0.3"/>
+                    </svg>
+                    <div class="floating-icons">
+                        <div class="float-icon java">Java</div>
+                        <div class="float-icon react">React</div>
+                        <div class="float-icon spring">Spring</div>
+                        <div class="float-icon python">Python</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description">
+                        I am a Computer Science Engineering student with strong interests in Full Stack Development, Backend Engineering, Machine Learning, and Software Development. I enjoy building scalable web applications and intelligent systems using modern technologies such as Spring Boot, React, MySQL, MongoDB, and Machine Learning frameworks.
+                    </p>
+                    <p class="about-description">
+                        My passion lies in solving real-world problems through technology and continuously learning new tools, frameworks, and software engineering practices.
+                    </p>
+
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <h4>Education</h4>
+                            <p>Computer Science Engineering</p>
+                            <p class="highlight-detail">National Engineering College</p>
+                        </div>
+                        <div class="highlight-item">
+                            <h4>CGPA</h4>
+                            <p>7.21/ 10</p>
+                            <p class="highlight-detail">Consistent Performance</p>
+                        </div>
+                        <div class="highlight-item">
+                            <h4>Graduation</h4>
+                            <p>2027</p>
+                            <p class="highlight-detail">Expected</p>
+                        </div>
+                        <div class="highlight-item">
+                            <h4>Focus</h4>
+                            <p>Full Stack Development</p>
+                            <p class="highlight-detail">Backend & ML</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>4+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>5+</h3>
+                        <p>Certifications</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>12+</h3>
+                        <p>Technologies</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>2024</h3>
+                        <p>Started Journey</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume">
+        <div class="container">
+            <h2 class="section-title">Resume</h2>
+            
+            <div class="resume-wrapper">
+                <div class="resume-card">
+                    <div class="resume-icon">
+                        <svg viewBox="0 0 200 240" class="resume-svg">
+                            <defs>
+                                <linearGradient id="resumeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#0099cc;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <!-- Document shape -->
+                            <rect x="30" y="20" width="140" height="200" fill="none" stroke="url(#resumeGrad)" stroke-width="2" rx="5"/>
+                            <!-- Document lines -->
+                            <line x1="50" y1="50" x2="150" y2="50" stroke="url(#resumeGrad)" stroke-width="2"/>
+                            <line x1="50" y1="75" x2="150" y2="75" stroke="url(#resumeGrad)" stroke-width="1.5" opacity="0.8"/>
+                            <line x1="50" y1="90" x2="130" y2="90" stroke="url(#resumeGrad)" stroke-width="1.5" opacity="0.8"/>
+                            <line x1="50" y1="110" x2="150" y2="110" stroke="url(#resumeGrad)" stroke-width="1.5" opacity="0.6"/>
+                            <line x1="50" y1="125" x2="140" y2="125" stroke="url(#resumeGrad)" stroke-width="1.5" opacity="0.6"/>
+                            <line x1="50" y1="145" x2="150" y2="145" stroke="url(#resumeGrad)" stroke-width="1.5" opacity="0.6"/>
+                            <line x1="50" y1="160" x2="135" y2="160" stroke="url(#resumeGrad)" stroke-width="1.5" opacity="0.6"/>
+                            <line x1="50" y1="180" x2="150" y2="180" stroke="url(#resumeGrad)" stroke-width="1.5" opacity="0.6"/>
+                            <line x1="50" y1="195" x2="120" y2="195" stroke="url(#resumeGrad)" stroke-width="1.5" opacity="0.6"/>
+                            <!-- Download arrow -->
+                            <path d="M 160 35 L 170 45 L 160 55" fill="none" stroke="url(#resumeGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <line x1="165" y1="35" x2="165" y2="55" stroke="url(#resumeGrad)" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    
+                    <div class="resume-content">
+                        <h3 class="resume-name">Gokul Krishna</h3>
+                        <p class="resume-role">Aspiring Full Stack Developer</p>
+                        <p class="resume-subtitle">Java Developer | Spring Boot | Machine Learning</p>
+                        
+                        <div class="resume-info">
+                            <div class="resume-detail">
+                                <svg viewBox="0 0 24 24" width="16" height="16">
+                                    <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"/>
+                                </svg>
+                                <span>Computer Science Engineering</span>
+                            </div>
+                            <div class="resume-detail">
+                                <svg viewBox="0 0 24 24" width="16" height="16">
+                                    <path fill="currentColor" d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zm-5.04-6.71l-2.75 3.54-2.08-2.68c-.26-.33-.71-.33-.98.01-.27.34-.22.85.09 1.14l2.63 3.37c.26.33.71.33.98 0l3.28-4.21c.31-.41.24-.95-.15-1.24-.4-.28-.95-.16-1.27.24z"/>
+                                </svg>
+                                <span>National Engineering College</span>
+                            </div>
+                        </div>
+                        
+                        <p class="resume-description">
+                            Passionate Full Stack Developer with expertise in Java, Spring Boot, React, and Machine Learning. Skilled in building scalable web applications and developing intelligent systems.
+                        </p>
+                        
+                        <a href="Gokul krishna resume.pdf" download class="btn btn-primary btn-resume">
+                            <svg viewBox="0 0 24 24" width="18" height="18" style="display: inline; margin-right: 8px; vertical-align: middle;">
+                                <path fill="currentColor" d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                            </svg>
+                            Download Resume
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            
+            <div class="education-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <svg viewBox="0 0 24 24" width="24" height="24">
+                            <path fill="currentColor" d="M12 2l-5.5 9h11z"/>
+                            <path fill="currentColor" d="M17.5 13c-3 0-5.5-2.5-5.5-5.5s2.5-5.5 5.5-5.5 5.5 2.5 5.5 5.5-2.5 5.5-5.5 5.5zm0-9c-1.9 0-3.5 1.6-3.5 3.5s1.6 3.5 3.5 3.5 3.5-1.6 3.5-3.5-1.6-3.5-3.5-3.5z"/>
+                            <rect x="3" y="18" width="18" height="2" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Bachelor of Engineering</h3>
+                        <p class="timeline-subtitle">Computer Science Engineering</p>
+                        <p class="timeline-institution">National Engineering College</p>
+                        <div class="timeline-details">
+                            <span class="detail-badge">CGPA: 7.21/10</span>
+                            <span class="detail-badge">Expected: 2027</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title">Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Java</div>
+                        <div class="skill-item">Python</div>
+                        <div class="skill-item">C++</div>
+                        <div class="skill-item">C</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">HTML5</div>
+                        <div class="skill-item">CSS3</div>
+                        <div class="skill-item">JavaScript</div>
+                        <div class="skill-item">React</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Spring Boot</div>
+                        <div class="skill-item">Node.js</div>
+                        <div class="skill-item">REST APIs</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Databases</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">MySQL</div>
+                        <div class="skill-item">MongoDB</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Core Concepts</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Data Structures</div>
+                        <div class="skill-item">OOP</div>
+                        <div class="skill-item">DBMS</div>
+                        <div class="skill-item">OS</div>
+                        <div class="skill-item">Computer Networks</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Tools & Platforms</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Git</div>
+                        <div class="skill-item">GitHub</div>
+                        <div class="skill-item">VS Code</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="proficiency-section">
+                <h3 class="section-subtitle">Skill Proficiency</h3>
+                <div class="proficiency-list">
+                    <div class="proficiency-item">
+                        <div class="proficiency-header">
+                            <span>Java</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="proficiency-bar">
+                            <div class="proficiency-fill" style="width: 90%"></div>
+                        </div>
+                    </div>
+
+                    <div class="proficiency-item">
+                        <div class="proficiency-header">
+                            <span>Spring Boot</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="proficiency-bar">
+                            <div class="proficiency-fill" style="width: 85%"></div>
+                        </div>
+                    </div>
+
+                    <div class="proficiency-item">
+                        <div class="proficiency-header">
+                            <span>React</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="proficiency-bar">
+                            <div class="proficiency-fill" style="width: 80%"></div>
+                        </div>
+                    </div>
+
+                    <div class="proficiency-item">
+                        <div class="proficiency-header">
+                            <span>Python</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="proficiency-bar">
+                            <div class="proficiency-fill" style="width: 85%"></div>
+                        </div>
+                    </div>
+
+                    <div class="proficiency-item">
+                        <div class="proficiency-header">
+                            <span>MySQL</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="proficiency-bar">
+                            <div class="proficiency-fill" style="width: 85%"></div>
+                        </div>
+                    </div>
+
+                    <div class="proficiency-item">
+                        <div class="proficiency-header">
+                            <span>JavaScript</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="proficiency-bar">
+                            <div class="proficiency-fill" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 300 200" class="placeholder-svg">
+                                <defs>
+                                    <linearGradient id="proj1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#ff6b6b;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#ee5a6f;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                                <rect width="300" height="200" fill="url(#proj1)" opacity="0.3"/>
+                                <circle cx="80" cy="60" r="30" fill="url(#proj1)" opacity="0.6"/>
+                                <rect x="150" y="80" width="100" height="80" fill="url(#proj1)" opacity="0.5" rx="10"/>
+                                <path d="M 60 140 Q 80 120 100 140 T 140 140" stroke="url(#proj1)" stroke-width="3" fill="none" opacity="0.7"/>
+                            </svg>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/Gokul79618" target="_blank" rel="noopener noreferrer" class="project-btn">GitHub</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">UAV Safe Landing System</h3>
+                        <p class="project-description">
+                            Developed a UAV Safe Landing System using Machine Learning techniques to identify safe landing zones for unmanned aerial vehicles.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Machine Learning</span>
+                            <span class="tech-tag">Computer Vision</span>
+                            <span class="tech-tag">Data Processing</span>
+                        </div>
+                        <p class="project-role">Role: ML Model Development & Software Integration</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 300 200" class="placeholder-svg">
+                                <defs>
+                                    <linearGradient id="proj2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#4ecdc4;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#44a08d;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                                <rect width="300" height="200" fill="url(#proj2)" opacity="0.3"/>
+                                <rect x="30" y="40" width="60" height="120" fill="url(#proj2)" opacity="0.6" rx="5"/>
+                                <rect x="120" y="30" width="60" height="130" fill="url(#proj2)" opacity="0.5" rx="5"/>
+                                <rect x="210" y="50" width="60" height="110" fill="url(#proj2)" opacity="0.7" rx="5"/>
+                            </svg>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/Gokul79618" target="_blank" rel="noopener noreferrer" class="project-btn">GitHub</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Ayurvedic Doctor Consultation System</h3>
+                        <p class="project-description">
+                            Developed a full-stack web application enabling secure online consultations and appointment scheduling between patients and practitioners.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">REST APIs</span>
+                        </div>
+                        <p class="project-role">Role: Full Stack Development</p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 300 200" class="placeholder-svg">
+                                <defs>
+                                    <linearGradient id="proj3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#f093fb;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#f5576c;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                                <rect width="300" height="200" fill="url(#proj3)" opacity="0.3"/>
+                                <circle cx="150" cy="100" r="40" fill="url(#proj3)" opacity="0.6"/>
+                                <rect x="70" y="80" width="30" height="60" fill="url(#proj3)" opacity="0.5"/>
+                                <rect x="200" y="80" width="30" height="60" fill="url(#proj3)" opacity="0.7"/>
+                            </svg>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/Gokul79618" target="_blank" rel="noopener noreferrer" class="project-btn">GitHub</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Pharmacy Management System</h3>
+                        <p class="project-description">
+                            Developed an inventory and billing management system for pharmacies with stock tracking and invoice generation functionalities.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">REST APIs</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Frontend</span>
+                        </div>
+                        <p class="project-role">Role: Full Stack Development</p>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 300 200" class="placeholder-svg">
+                                <defs>
+                                    <linearGradient id="proj4" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#fa709a;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#fee140;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                                <rect width="300" height="200" fill="url(#proj4)" opacity="0.3"/>
+                                <rect x="40" y="50" width="70" height="100" fill="url(#proj4)" opacity="0.6" rx="5"/>
+                                <rect x="130" y="40" width="70" height="110" fill="url(#proj4)" opacity="0.5" rx="5"/>
+                                <rect x="220" y="60" width="50" height="90" fill="url(#proj4)" opacity="0.7" rx="5"/>
+                            </svg>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/Gokul79618" target="_blank" rel="noopener noreferrer" class="project-btn">GitHub</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Online Food Ordering System</h3>
+                        <p class="project-description">
+                            Built a web-based platform for viewing menus and placing online food orders with user-friendly interface.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <p class="project-role">Role: Full Stack Development</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title">Certifications & Achievements</h2>
+            
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <svg viewBox="0 0 24 24" width="40" height="40">
+                            <path fill="currentColor" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3>Database Management Systems (DBMS)</h3>
+                    <p class="cert-provider">Infosys Springboard</p>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <svg viewBox="0 0 24 24" width="40" height="40">
+                            <path fill="currentColor" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3>Python Programming</h3>
+                    <p class="cert-provider">Udemy</p>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <svg viewBox="0 0 24 24" width="40" height="40">
+                            <path fill="currentColor" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3>MongoDB Fundamentals</h3>
+                    <p class="cert-provider">MongoDB University</p>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <svg viewBox="0 0 24 24" width="40" height="40">
+                            <path fill="currentColor" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p class="cert-provider">Infosys Springboard</p>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <svg viewBox="0 0 24 24" width="40" height="40">
+                            <path fill="currentColor" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3>Cryptography Fundamentals</h3>
+                    <p class="cert-provider">Online Course</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coursework Section -->
+    <section id="coursework" class="coursework">
+        <div class="container">
+            <h2 class="section-title">Core Coursework</h2>
+            
+            <div class="coursework-grid">
+                <div class="course-card">
+                    <div class="course-icon">📊</div>
+                    <h3>Data Structures & Algorithms</h3>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">💾</div>
+                    <h3>Database Management Systems</h3>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">⚙️</div>
+                    <h3>Operating Systems</h3>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🌐</div>
+                    <h3>Computer Networks</h3>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🔧</div>
+                    <h3>Software Engineering</h3>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🏗️</div>
+                    <h3>Object-Oriented Programming</h3>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🤖</div>
+                    <h3>Machine Learning Fundamentals</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soft Skills Section -->
+    <section id="softskills" class="soft-skills">
+        <div class="container">
+            <h2 class="section-title">Soft Skills</h2>
+            
+            <div class="soft-skills-grid">
+                <div class="soft-skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" width="40" height="40">
+                            <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"/>
+                        </svg>
+                    </div>
+                    <h3>Logical Thinking</h3>
+                    <p>Strong analytical and problem-solving capabilities</p>
+                </div>
+
+                <div class="soft-skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" width="40" height="40">
+                            <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm0-13c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5z"/>
+                        </svg>
+                    </div>
+                    <h3>Analytical Thinking</h3>
+                    <p>Ability to break down complex problems</p>
+                </div>
+
+                <div class="soft-skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" width="40" height="40">
+                            <path fill="currentColor" d="M21 16v-5h-3V4c0-.55-.45-1-1-1H7c-.55 0-1 .45-1 1v7H3v5h3v5h2v-5h6v5h2v-5h3zm-9-8H8v-3h4v3z"/>
+                        </svg>
+                    </div>
+                    <h3>Problem Solving</h3>
+                    <p>Creative and innovative solution development</p>
+                </div>
+
+                <div class="soft-skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" width="40" height="40">
+                            <path fill="currentColor" d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm8 0c1.66 0 2.99-1.34 2.99-3S25.66 5 24 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+                        </svg>
+                    </div>
+                    <h3>Team Collaboration</h3>
+                    <p>Excellent working with diverse teams</p>
+                </div>
+
+                <div class="soft-skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" width="40" height="40">
+                            <path fill="currentColor" d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12h-8v-2h8v2zm0-3h-8V9h8v2zm0-3H4V4h14v4z"/>
+                        </svg>
+                    </div>
+                    <h3>Communication</h3>
+                    <p>Clear and effective communication skills</p>
+                </div>
+
+                <div class="soft-skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" width="40" height="40">
+                            <path fill="currentColor" d="M11.99 5V1h-1v4H8.01V1H7v4H3.99V1h-1v4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2v-2h-1v2h-3.99V1h-1v4zm8.9 16H4.1V8h14.89v13z"/>
+                        </svg>
+                    </div>
+                    <h3>Time Management</h3>
+                    <p>Efficient planning and task prioritization</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2 class="section-title">Achievements & Activities</h2>
+            
+            <div class="achievements-list">
+                <div class="achievement-item">
+                    <div class="achievement-icon">🏆</div>
+                    <p>Participated in technical workshops and hackathons</p>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">✅</div>
+                    <p>Completed multiple end-to-end web development projects</p>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">🤖</div>
+                    <p>Developed Machine Learning and AI-based academic projects</p>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">🚀</div>
+                    <p>Built Full Stack applications using React and Spring Boot</p>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">💻</div>
+                    <p>Regularly practice Data Structures and Algorithms</p>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">🤝</div>
+                    <p>Collaborated in team-based software development projects</p>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">📚</div>
+                    <p>Strong interest in Software Engineering and Backend Development</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            
+            <div class="contact-wrapper">
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24">
+                                <path fill="currentColor" d="M17.35 1.47L12 0l-5.35 1.47A7.27 7.27 0 007.14 15.8l4.86 5.73 4.86-5.73c3.47-4.28 3.39-10.9 0.49-15.33zm-5.35 12.53l-2-2.36 2-2.36 2 2.36-2 2.36z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+919360587376">+91 9360587376</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24">
+                                <path fill="currentColor" d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:kgokul7376@gmail.com">kgokul7376@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24">
+                                <path fill="currentColor" d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Social</h4>
+                            <div class="contact-social">
+                                <a href="https://github.com/Gokul79618" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                <a href="https://linkedin.com/in/gokul-krishna-66a723370" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Gokul Krishna. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-socials">
+                    <a href="https://github.com/Gokul79618" target="_blank" rel="noopener noreferrer" title="GitHub">
+                        <svg viewBox="0 0 24 24" width="20" height="20">
+                            <path fill="currentColor" d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com/in/gokul-krishna-66a723370" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                        <svg viewBox="0 0 24 24" width="20" height="20">
+                            <path fill="currentColor" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back To Top Button -->
+    <button id="backToTop" class="back-to-top" title="Back to Top">
+        <svg viewBox="0 0 24 24" width="24" height="24">
+            <path fill="currentColor" d="M7 14l5-5 5 5z"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
